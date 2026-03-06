@@ -56,7 +56,7 @@ EXTMEM_DRIVER_USER_StatusTypeDef EXTMEM_DRIVER_USER_Init(uint32_t MemoryId,
   /* Define InterfaceMode and transferRate */
   Flash.InterfaceMode = BSP_HSPI_NOR_OPI_MODE;
   Flash.TransferRate = BSP_HSPI_NOR_STR_TRANSFER;
-  BSP_HSPI_NOR_Init(0, &Flash) 
+  BSP_HSPI_NOR_Init(0, &Flash);
   return retr;
 }
 
